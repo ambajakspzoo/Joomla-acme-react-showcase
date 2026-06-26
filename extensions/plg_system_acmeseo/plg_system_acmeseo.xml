@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>plg_system_acmeseo</name>
+    <element>acmeseo</element>
+    <author>Acme</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 Acme</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>PLG_SYSTEM_ACMESEO_XML_DESCRIPTION</description>
+    <namespace path="src">Acme\Plugin\System\Acmeseo</namespace>
+    <files>
+        <folder plugin="acmeseo">services</folder>
+        <folder>src</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_acmeseo.ini</language>
+        <language tag="en-GB">language/en-GB/plg_system_acmeseo.sys.ini</language>
+    </languages>
+</extension>

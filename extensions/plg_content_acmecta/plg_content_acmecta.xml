@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="content" method="upgrade">
+    <name>plg_content_acmecta</name>
+    <element>acmecta</element>
+    <author>Acme</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 Acme</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>PLG_CONTENT_ACMECTA_XML_DESCRIPTION</description>
+    <namespace path="src">Acme\Plugin\Content\Acmecta</namespace>
+    <files>
+        <folder plugin="acmecta">services</folder>
+        <folder>src</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_content_acmecta.ini</language>
+        <language tag="en-GB">language/en-GB/plg_content_acmecta.sys.ini</language>
+    </languages>
+</extension>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_hours</name>
+    <element>mod_hours</element>
+    <author>Acme</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 Acme</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_HOURS_XML_DESCRIPTION</description>
+    <namespace path="src">Acme\Module\Hours</namespace>
+    <files><folder>services</folder><folder>src</folder><folder>tmpl</folder></files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_hours.ini</language>
+        <language tag="en-GB">language/en-GB/mod_hours.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="title" type="text" label="MOD_HOURS_PARAM_LABEL" default="Business hours" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
